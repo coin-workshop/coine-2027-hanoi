@@ -24,7 +24,7 @@ timezone: "Indochina Time (ICT, UTC+7)"
 
 # Paper submission. Leave submission_url empty to hide the "Submit" buttons.
 # TODO: confirm the OpenReview group once the venue is created.
-submission_url: "https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/COINE"
+submission_url: ""
 
 # Short note shown under the important dates. Set to "" to hide it.
 dates_note: "Dates are tentative and follow the AAMAS 2027 recommended workshop timeline. All deadlines are Anywhere on Earth (AoE)."
@@ -40,7 +40,6 @@ host:
   url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
   venue_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/venue/"
   visa_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/visa/"
-  blue_sky_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-blue-sky-ideas/"
 
 # Links used across the site
 series_url: "https://coin-workshop.github.io/coine_workshop_series.html"
