@@ -1,11 +1,10 @@
 ---
-title: "International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE), co-located with AAMAS 2027"
-lede: COINE 2027 will be held on {{ site.workshop_date }} in {{ site.host.city }}, co-located with [{{ site.host.name }}]({{ site.host.url }}). See the [call for papers]({{ '/call_for_papers.html' | relative_url }}) for topics, tracks and submission details. All deadlines are Anywhere on Earth (AoE).
-
+title: COINE 2027
+lede: "International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (COINE), co-located with AAMAS 2027."
 aside: dates
 ---
 
-# COINE 2027 will be held on {{ site.workshop_date }} in {{ site.host.city }}, co-located with [{{ site.host.name }}]({{ site.host.url }}). See the [call for papers]({{ '/call_for_papers.html' | relative_url }}) for topics, tracks and submission details. All deadlines are Anywhere on Earth (AoE).
+COINE 2027 will be held on {{ site.workshop_date }} in {{ site.host.city }}, co-located with [{{ site.host.name }}]({{ site.host.url }}). See the [call for papers]({{ '/call_for_papers.html' | relative_url }}) for topics, tracks and submission details. All deadlines are Anywhere on Earth (AoE).
 
 ## About the workshop
 
