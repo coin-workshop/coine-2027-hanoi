@@ -6,57 +6,67 @@ aside: dates
 
 ## Overview
 
-The growing pervasiveness of open systems raises a range of challenges and opportunities for developing technologies in the area of autonomous agents and multi-agent systems (MAS). In open MAS, artificial and human autonomous agents, their modes of interaction, and the goals pursued by the system may change over time. The view of coordination and control has to be expanded to consider not only an agent-centric perspective but societal and organization-centric views as well. Moreover, in open multi-agent systems, the autonomy of the agents can work against the effectiveness of the system and of the society. There is therefore a need for tools and techniques for articulating interactions, in order to make MAS more effective in attaining collective goals, to align agent behaviors with shared human values, and to make MAS more trustworthy, predictable and understandable for humans.
+Multi-agent systems (MAS) are often understood as complex entities in which a multitude of agents interact, usually with some intended individual or collective purpose. Such a view tends to assume some form of structure, or set of norms or conventions that articulate or restrain interactions in order to support agents to be more effective in attaining their goals, more certain for participants or more predictable. The engineering of effective regulatory mechanisms is a key problem for the design of open complex MAS.
 
-Coordination, organizations, institutions, norms and ethics are five key governance elements for the regulation of open multi-agent systems. COINE is an evolution of the COIN (Coordination, Organizations, Institutions and Norms in Agent Systems) workshop series, which ran at AAMAS 18 times, at IJCAI twice, at AAAI in 2008, and at ECAI in 2006 and 2016 (see the [series website](http://www2.pcs.usp.br/~coin)), and produced 17 volumes of post-proceedings in Springer’s Lecture Notes in Artificial Intelligence. In 2020, ethics was added to the name and acronym (now COINE), and the governance of MAS was added to the full title as the common objective uniting the various threads of research. The workshop has been held in this format seven times (2020–2026).
+Due to the growing pervasiveness of Agentic AI in open socio-technical environments, the relevance of this problem has become particularly evident in recent years. Openness, heterogeneity, dynamicity, and scalability of such MAS pose new demands, raising a range of challenges and opportunities. The view of coordination and control has to be expanded to consider not only an agent-centric perspective but societal and organization-centric views as well. Moreover, in the case of open MAS, the autonomy of individual agents can work against the effectiveness of the society. A need thus arises for tools and techniques that articulate interactions in order to make MAS more effective in attaining collective goals; aligning agent behaviors with shared human values; and more trustworthy, predictable and understandable for humans.
 
-Continuing this tradition, COINE brings together researchers in autonomous agents and multi-agent systems working on the scientific and technological aspects of social coordination, organizational theory, normative MAS, artificial or electronic institutions, and agents aware of norms, policies and ethics.
+Coordination, organizations, institutions, norms and ethics (COINE) are five key governance elements for the regulation of open MAS. The COINE workshop aims to unite researchers in autonomous agents and MAS who focus on the scientific and technological aspects of social coordination, organizational theory, normative MAS, artificial or electronic institutions, and agents aware of norms, policies, and ethics.
 
 ## Topics
 
-We invite submissions that address any of the following aspects:
+We seek to attract papers that address:
 
-- Mathematical, logical, computational, philosophical, legal and pragmatic issues related to coordination, organizations, institutions, norms and ethics
+- Mathematical, logical, computational, philosophical, legal, and pragmatic issues related to the issues above
 - Modeling, animation and simulation techniques for open MAS
-- Tools, prototypes and working systems
-- The relationship between COINE and the rapidly evolving AI landscape, including large language models and generative AI
-- Value alignment problems within MAS in the COINE domain
+- Tools, prototypes and actual working systems
+- Topics investigating the relationship between COINE and the rapidly evolving AI landscape (e.g., including LLMs and Generative AI)
+- Topics exploring the value-aligned problems within MAS in the COINE domain
 - Experimental investigation of the effectiveness of COINE technologies
 - Challenging or innovative ideas relevant to the field
 
-The workshop complements the main AAMAS program with a more relaxed and in-depth discussion of MAS from a social perspective, and has proven to be an event that encourages debate and fosters collaboration among researchers in these topics.
+## Tracks
 
-## Paper types
+Participants are invited to submit a paper in the [LNCS format]({{ site.lncs_guidelines_url }}) to the following tracks:
 
-We solicit three types of papers in the [Springer LNCS format]({{ site.lncs_guidelines_url }}):
+Main track
+: Full research papers, 16 pages, excluding references.
 
-Full research papers
-: Up to 16 pages, excluding references.
+Poster track
+: Early-innovation papers that are work-in-progress papers, 10 pages, excluding references. These will be reviewed with an emphasis on novelty/originality of the idea.
 
-Short research papers
-: Up to 10 pages, excluding references. These early-innovation papers present work in progress and are reviewed with an emphasis on the novelty and originality of the idea.
+PhD Student track (new for COINE 2027)
+: Extended abstracts, 4 pages, including references. PhD students are invited to describe their PhD topic and outline some of the results obtained so far as well as their plans for continuing the work.
 
-Blue sky ideas
-: Up to 16 pages, excluding references. These papers share the scope of the [AAMAS 2027 Blue Sky Ideas track]({{ site.host.blue_sky_url }}), focused on COINE topics.
+All papers must be written in English and submitted in PDF format. **Please indicate the track at the end of the paper title: (Main), (Poster) or (PhD Student).**
 
-All papers must be written in English and submitted in PDF format. **Add the paper type at the end of the title: (Full), (Short) or (Blue Sky).**
-
-## Submission {#submission}
+## Submission and review
 
 {% if site.submission_url and site.submission_url != "" -%}
-Submit your paper through OpenReview: [{{ site.submission_url }}]({{ site.submission_url }})
+All submissions will be managed through OpenReview: [{{ site.submission_url }}]({{ site.submission_url }})
 {%- else -%}
-The submission link will be announced here.
+The OpenReview submission link will be announced here.
 {%- endif %}
 
-Submitted papers are reviewed single-blind by at least two members of the programme committee.
+Submissions will be reviewed by the organising committee and program committee, with each submission receiving at least two independent reviews.
 
-Submitting a paper is an undertaking that, if the paper is accepted, at least one of the authors will attend the workshop to present the work. AAMAS 2027 is an in-person event, and authors of accepted papers are expected to present in person. Talks will be scheduled in {{ site.timezone }}.
-<!-- The 2026 call also allowed case-by-case exceptions for online presentation.
-     Add a sentence here if COINE 2027 offers the same, and if AAMAS 2027 permits it. -->
+Submission of a paper should be regarded as an undertaking that, should the paper be accepted, at least one of the authors will attend the workshop to present the work. 
 
-## Proceedings
+## At the workshop
 
-As with previous COIN(E) workshops, COINE intends to publish post-proceedings in Springer’s LNAI series (pending confirmation). Authors will be invited to submit revised and extended versions of their papers for consideration.
+Paper sessions will include contributions from both the Main track and the PhD Student track. Main track presentations will be allocated around 15 minutes, including time for questions and discussion, while PhD Student track presentations will follow a shorter format of approximately 8 minutes, including Q&A. The exact presentation timings will be determined based on the number of accepted papers and the time available. The workshop aims to provide ample opportunities for constructive feedback, in-depth discussions, and interaction among participants.
 
-Revised papers must take into account the discussion held during the workshop, so only papers presented at the workshop will be considered for the post-proceedings volume.
+Accepted Poster track papers will be presented as posters during coffee breaks.
+
+Every accepted student speaker will be assigned to a mentor from the COINE community, and will be able to discuss their research with their mentor during one of the coffee breaks. The workshop organizers will match PhD students with mentors based on research topics.
+
+We will encourage each speaker to submit a video recording of their talk before the workshop. We plan to make the recordings accessible on the workshop website.
+
+## Best Paper and Best Student Paper
+
+Papers submitted to the Main track will be considered for a Best Paper award, and for a Best Student Paper award if the first author is a student. The selection will be done by the Program Committee members and the workshop organizers.
+
+## Publication
+
+COINE has a tradition of publishing an annual volume of revised and extended papers in the Springer Lecture Notes in Artificial Intelligence series, and we aim to continue this tradition for COINE 2027. Authors of selected accepted papers will be invited to submit revised versions for inclusion in the post-proceedings. In their revisions, authors need to take into account the initial reviews and the workshop discussions. The revised papers will be reviewed by a member of the review committee and the workshop organisers.
+
+In addition to the post-proceedings, we are exploring the possibility of organising a journal special issue featuring selected contributions from the workshop.

@@ -1,189 +1,73 @@
-// Homepage: acronym hero and sections.
+// Homepage
 
-.hero {
-  padding-top: clamp(3rem, 8vw, 6.5rem);
-  padding-bottom: clamp(3rem, 7vw, 5.5rem);
+.home {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-bottom: clamp(3.5rem, 8vw, 6rem);
 }
 
-.hero__inner {
-  display: grid;
-  gap: 2.75rem;
-  align-items: end;
+.home-intro {
+  max-width: 46rem;
 }
 
-@media (min-width: 62rem) {
-  .hero__inner {
-    grid-template-columns: minmax(0, 1.6fr) minmax(19rem, 1fr);
-    gap: 4rem;
-  }
-}
-
-// The five governance elements, stacked so the initials spell COINE.
-.hero__title {
-  font-size: clamp(2.6rem, 12.5vw, 5.25rem);
-  font-weight: 400;
-  line-height: 1.04;
-  letter-spacing: -0.035em;
-  color: var(--slate);
-}
-
-.acro {
-  display: block;
-}
-
-.acro__initial {
-  color: var(--ink);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-}
-
-.acro__rest {
-  display: inline-block;
-}
-
-.hero__for {
-  display: block;
-  margin-top: 1.5rem;
-  max-width: 24em;
-  font-size: clamp(1.3125rem, 2.2vw, 1.5rem);
-  font-weight: 500;
-  line-height: 1.3;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-}
-
-.hero__info {
+.home-meta {
+  margin-top: 0.75rem;
   font-family: var(--font-sans);
-}
-
-@media (min-width: 62rem) {
-  .hero__info {
-    padding: 0 0 0.35rem 2.5rem;
-    border-left: 1px solid var(--line);
-  }
-}
-
-.hero__intro {
-  max-width: 26rem;
-  font-family: var(--font-serif);
-  font-size: var(--step-1);
-  line-height: 1.55;
   color: var(--slate);
 }
 
-.hero__when {
-  margin-top: 1.5rem;
-}
-
-.hero__date,
-.hero__place {
-  display: block;
-}
-
-.hero__date {
-  font-size: var(--step-4);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
-  color: var(--ink);
-}
-
-.hero__place {
-  margin-top: 0.3rem;
-  font-size: var(--step-2);
-  color: var(--slate);
-}
-
-.hero__actions {
-  margin-top: 2rem;
-  display: grid;
+.home-actions {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
-  max-width: 20rem;
 }
 
-// One orchestrated moment on load: the initials land, then each word unfolds.
-@media (prefers-reduced-motion: no-preference) {
-  .acro__initial,
-  .acro__rest,
-  .hero__for {
-    animation: coine-rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  }
-
-  .acro__rest {
-    animation-name: coine-unfold;
-    animation-duration: 0.7s;
-  }
-
-  .acro:nth-child(2) .acro__initial { animation-delay: 0.06s; }
-  .acro:nth-child(3) .acro__initial { animation-delay: 0.12s; }
-  .acro:nth-child(4) .acro__initial { animation-delay: 0.18s; }
-  .acro:nth-child(5) .acro__initial { animation-delay: 0.24s; }
-
-  .acro:nth-child(1) .acro__rest { animation-delay: 0.38s; }
-  .acro:nth-child(2) .acro__rest { animation-delay: 0.45s; }
-  .acro:nth-child(3) .acro__rest { animation-delay: 0.52s; }
-  .acro:nth-child(4) .acro__rest { animation-delay: 0.59s; }
-  .acro:nth-child(5) .acro__rest { animation-delay: 0.66s; }
-
-  .hero__for { animation-delay: 0.85s; }
+.home-block {
+  margin-top: clamp(3rem, 6vw, 4rem);
+  max-width: var(--measure);
 }
 
-@keyframes coine-rise {
-  from { opacity: 0; transform: translateY(0.2em); }
-  to { opacity: 1; transform: none; }
-}
-
-@keyframes coine-unfold {
-  from { opacity: 0; transform: translateX(-0.35em); }
-  to { opacity: 1; transform: none; }
-}
-
-// Sections
-
-.home-section {
-  padding-block: clamp(3rem, 7vw, 5rem);
-}
-
-.home-section + .home-section {
-  border-top: 1px solid var(--line);
-}
-
-.home-section--dates {
-  --dot-bg: var(--mist);
-  background: var(--mist);
-  border-top: 1px solid var(--line);
-}
-
-.home-section--dates + .home-section {
-  border-top-color: var(--line);
-}
-
-.section-title {
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-}
-
-.home-section--dates .section-title {
-  margin-bottom: 2.5rem;
+.home-heading {
+  font-size: var(--step-3);
+  margin-bottom: 1rem;
 }
 
 .section-note {
-  margin-top: 2.25rem;
-  max-width: var(--measure);
+  margin-top: 1rem;
   font-family: var(--font-sans);
-  font-size: var(--step-0);
+  font-size: var(--step--1);
   color: var(--slate);
 }
 
-.split {
-  display: grid;
-  gap: 1.5rem 4rem;
-}
+// Dates as a plain two-column list: what, and when.
+.dates--simple {
+  .dates__item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1.5rem;
+    padding: 0.7rem 0;
+    border-top: 1px solid var(--line);
+  }
 
-@media (min-width: 62rem) {
-  .split {
-    grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.4fr);
+  .dates__item:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .dates__item::before {
+    display: none;
+  }
+
+  .dates__when {
+    font-weight: 600;
+    text-align: right;
+  }
+
+  .dates__note,
+  .dates__status {
+    grid-column: 1 / -1;
+  }
+
+  .dates__item.is-past {
+    color: var(--slate);
   }
 }
