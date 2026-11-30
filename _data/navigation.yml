@@ -1,0 +1,31 @@
+# Header navigation.
+# Set `show: false` to hide a page from the menu until it is ready.
+# The page itself still exists and works if someone has the link.
+
+- title: Call for papers
+  url: /call_for_papers.html
+
+- title: Committees
+  url: /committees.html
+
+- title: Accepted papers
+  url: /accepted_for_presentation.html
+  show: false          # turn on after author notification
+
+- title: Keynote
+  url: /keynote.html
+  show: false          # turn on once the speaker is announced
+
+- title: Program
+  url: /technical_programme.html
+  show: false          # turn on once the schedule is set
+
+- title: Post-proceedings
+  url: /proceedings.html
+  show: false          # turn on after the workshop
+
+- title: COINE series
+  url: /coine_series.html
+
+- title: Contact
+  url: /contact.html

@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__about">
+      <p class="site-footer__name">COINE {{ site.year }}</p>
+      <p>{{ site.long_title }}. Co-located with <a href="{{ site.host.url }}">{{ site.host.name }}</a>, {{ site.host.city }}.</p>
+    </div>
+
+    <div class="site-footer__links">
+      <h2 class="site-footer__heading">Workshop</h2>
+      <ul>
+        <li><a href="{{ '/call_for_papers.html' | relative_url }}">Call for papers</a></li>
+        <li><a href="{{ '/contact.html' | relative_url }}">Contact the organizers</a></li>
+        <li><a href="{{ site.series_url }}">COINE workshop series</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__links">
+      <h2 class="site-footer__heading">Elsewhere</h2>
+      <ul>
+        <li><a href="{{ site.host.url }}">{{ site.host.name }} website</a></li>
+        <li><a href="{{ site.springer_series_url }}">Post-proceedings at Springer</a></li>
+        {%- if site.repo_url %}
+        <li><a href="{{ site.repo_url }}">Site source on GitHub</a></li>
+        {%- endif %}
+      </ul>
+    </div>
+  </div>
+</footer>

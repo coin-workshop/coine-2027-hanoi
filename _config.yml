@@ -1,0 +1,91 @@
+###############################################################################
+# COINE 2027 – site configuration
+#
+# Most edition-specific details live here. Lists that change during the year
+# (dates, committee, papers, program, keynotes, navigation) live in _data/.
+###############################################################################
+
+title: "COINE 2027"
+long_title: "International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems"
+description: "COINE 2027, the international workshop on coordination, organizations, institutions, norms and ethics for governance of multi-agent systems, co-located with AAMAS 2027 in Hanoi, Vietnam."
+year: 2027
+
+# Shown in the homepage hero. COINE has run in its current form since 2020,
+# so 2027 is the eighth edition.
+edition_ordinal: "eighth"
+
+# Workshop day as it should read on the page. Change to e.g. "3 May 2027"
+# once AAMAS assigns the day. (The date used for the countdown is in
+# _data/dates.yml.)
+workshop_date: "3–4 May 2027"
+
+# Time zone in which talks are scheduled.
+timezone: "Indochina Time (ICT, UTC+7)"
+
+# Paper submission. Leave submission_url empty to hide the "Submit" buttons.
+# TODO: confirm the OpenReview group once the venue is created.
+submission_url: "https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/COINE"
+
+# Short note shown under the important dates. Set to "" to hide it.
+dates_note: "Dates are tentative and follow the AAMAS 2027 recommended workshop timeline. All deadlines are Anywhere on Earth (AoE)."
+
+# Host conference
+host:
+  name: "AAMAS 2027"
+  full_name: "26th International Conference on Autonomous Agents and Multiagent Systems"
+  dates: "3–7 May 2027"
+  workshop_days: "3–4 May 2027"
+  city: "Hanoi, Vietnam"
+  venue: "JW Marriott Hotel Hanoi"
+  url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+  venue_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/venue/"
+  visa_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/visa/"
+  blue_sky_url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-blue-sky-ideas/"
+
+# Links used across the site
+series_url: "https://coin-workshop.github.io/coine_workshop_series.html"
+previous_edition:
+  name: "COINE 2026 in Paphos"
+  url: "https://coin-workshop.github.io/coine-2026-paphos"
+springer_series_url: "https://link.springer.com/conference/coin"
+lncs_guidelines_url: "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines"
+repo_url: "https://github.com/coin-workshop/coine-2027-hanoi"
+
+###############################################################################
+# URLs
+#
+# For a project site at https://coin-workshop.github.io/coine-2027-hanoi
+# keep these as they are. If you name the repository differently, change
+# baseurl to "/<repository-name>".
+###############################################################################
+
+url: "https://coin-workshop.github.io"
+baseurl: "/coine-2027-hanoi"
+
+###############################################################################
+# Build settings (compatible with GitHub Pages)
+###############################################################################
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page

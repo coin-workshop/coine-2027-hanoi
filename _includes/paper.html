@@ -1,0 +1,23 @@
+{%- comment -%}
+  One paper. Pass either paper=<entry from _data/papers.yml>
+  or title= / authors= for a talk that is not in papers.yml.
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+{%- assign title = p.title | default: include.title -%}
+{%- assign authors = p.authors | default: include.authors -%}
+<p class="paper__title">{{ title }}</p>
+{%- if authors %}
+<p class="paper__authors">{{ authors }}</p>
+{%- endif %}
+{%- if p.type or p.pdf %}
+<p class="paper__extras">
+  {%- case p.type -%}
+    {%- when "full" -%}<span class="tag">Full paper</span>
+    {%- when "short" -%}<span class="tag">Short paper</span>
+    {%- when "blue-sky" -%}<span class="tag">Blue sky idea</span>
+  {%- endcase -%}
+  {%- if p.pdf %}
+  <a class="paper__pdf" href="{{ '/papers/' | append: p.pdf | relative_url }}">PDF<span class="visually-hidden"> of “{{ title }}”</span></a>
+  {%- endif %}
+</p>
+{%- endif %}

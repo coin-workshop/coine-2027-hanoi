@@ -1,0 +1,11 @@
+{%- comment -%} One organizer from _data/organizers.yml. {%- endcomment -%}
+{%- assign o = include.person -%}
+<li class="person">
+  <span class="person__name">
+    {%- if o.url and o.url != "" -%}<a href="{{ o.url }}">{{ o.name }}</a>{%- else -%}{{ o.name }}{%- endif -%}
+  </span>
+  <span class="person__affiliation">{{ o.affiliation }}</span>
+  {%- if o.email and o.email != "" %}
+  <a class="person__email" href="mailto:{{ o.email }}">{{ o.email }}</a>
+  {%- endif %}
+</li>

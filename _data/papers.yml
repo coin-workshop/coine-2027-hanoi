@@ -1,0 +1,18 @@
+# Accepted papers. Used on the "Accepted papers" page and by the program.
+#
+#   id:      any unique number; the program refers to papers by this id
+#   title:   paper title
+#   authors: authors as one string
+#   type:    full | short | blue-sky
+#   pdf:     file name inside /papers (leave out if there is no PDF yet)
+#
+# Example:
+#   - id: 1
+#     title: "SAMPLE TITLE"
+#     authors: "Nadin Kokciyan, Jessica Woodgate, Nirav Ajmeri"
+#     type: full
+#     pdf: paper_1.pdf
+#
+# While this list is empty, the page says when accepted papers will be listed.
+
+[]

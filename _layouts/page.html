@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="wrap page{% if page.aside %} page--aside{% endif %}{% if page.width == 'wide' %} page--wide{% endif %}">
+  <header class="page-header">
+    <h1 class="page-title">{{ page.title }}</h1>
+    {%- if page.lede %}
+    <p class="page-lede">{{ page.lede }}</p>
+    {%- endif %}
+  </header>
+
+  <div class="page-body">
+    <article class="prose">
+{{ content }}
+    </article>
+
+    {%- if page.aside == "dates" %}
+    <aside class="page-aside" aria-labelledby="aside-dates">
+      <div class="aside-panel">
+        <h2 id="aside-dates" class="aside-panel__title">Important dates</h2>
+        {% include dates.html variant="list" %}
+        {%- if site.submission_url and site.submission_url != "" %}
+        <a class="button button--primary button--block" href="{{ site.submission_url }}">Submit on OpenReview</a>
+        {%- endif %}
+      </div>
+    </aside>
+    {%- endif %}
+  </div>
+</div>

@@ -1,0 +1,74 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero__inner">
+    <h1 class="hero__title" aria-label="COINE {{ site.year }}: Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems">
+      <span class="acro" aria-hidden="true"><span class="acro__initial">C</span><span class="acro__rest">oordination</span></span>
+      <span class="acro" aria-hidden="true"><span class="acro__initial">O</span><span class="acro__rest">rganizations</span></span>
+      <span class="acro" aria-hidden="true"><span class="acro__initial">I</span><span class="acro__rest">nstitutions</span></span>
+      <span class="acro" aria-hidden="true"><span class="acro__initial">N</span><span class="acro__rest">orms</span></span>
+      <span class="acro" aria-hidden="true"><span class="acro__initial">E</span><span class="acro__rest">thics</span></span>
+      <span class="hero__for" aria-hidden="true">for Governance of Multi-Agent Systems</span>
+    </h1>
+
+    <div class="hero__info">
+      <p class="hero__intro">The {{ site.edition_ordinal }} edition of the international COINE workshop, co-located with <a href="{{ site.host.url }}">{{ site.host.name | replace: " ", "&nbsp;" }}</a>.</p>
+      <p class="hero__when">
+        <span class="hero__date">{{ site.workshop_date }}</span>
+        <span class="hero__place">{{ site.host.city }}</span>
+      </p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="{{ '/call_for_papers.html' | relative_url }}">Read the call for papers</a>
+        {%- if site.submission_url and site.submission_url != "" %}
+        <a class="button" href="{{ site.submission_url }}">Submit on OpenReview</a>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-section--dates" aria-labelledby="dates-title">
+  <div class="wrap">
+    <h2 id="dates-title" class="section-title">Important dates</h2>
+    {% include dates.html variant="timeline" %}
+    {%- if site.dates_note and site.dates_note != "" %}
+    <p class="section-note">{{ site.dates_note }}</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="about-title">
+  <div class="wrap split">
+    <h2 id="about-title" class="section-title">About the workshop</h2>
+    <div class="prose prose--lead-first">
+{{ content }}
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-section--venue" aria-labelledby="venue-title">
+  <div class="wrap split">
+    <h2 id="venue-title" class="section-title">In Hanoi, with {{ site.host.name }}</h2>
+    <div>
+      <dl class="facts">
+        <div class="facts__row">
+          <dt>When</dt>
+          <dd>{{ site.workshop_date }}, during the {{ site.host.name }} workshop days. The main conference runs {{ site.host.dates }}.</dd>
+        </div>
+        <div class="facts__row">
+          <dt>Where</dt>
+          <dd><a href="{{ site.host.venue_url }}">{{ site.host.venue }}</a>, {{ site.host.city }}</dd>
+        </div>
+        <div class="facts__row">
+          <dt>Format</dt>
+          <dd>In person. Talks are scheduled in {{ site.timezone }}.</dd>
+        </div>
+      </dl>
+      <ul class="link-list">
+        <li><a href="{{ site.host.url }}">{{ site.host.name }} website</a></li>
+        <li><a href="{{ site.host.visa_url }}">Visa information for Vietnam</a></li>
+      </ul>
+    </div>
+  </div>
+</section>

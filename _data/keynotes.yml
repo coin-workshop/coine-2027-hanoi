@@ -1,0 +1,14 @@
+# Keynote speakers. While this list is empty, the Keynote page says the
+# speaker will be announced soon. Add one entry per keynote.
+#
+#   - speaker: "Full Name"
+#     affiliation: "University"
+#     url: "https://…"                       # personal page (optional)
+#     photo: /assets/image/speaker.jpg       # square-ish photo, ~800 px wide (optional)
+#     title: "Talk title"
+#     abstract: >
+#       One or more paragraphs. Markdown is allowed.
+#     bio: >
+#       Short biography. Markdown is allowed.
+
+[]

@@ -1,0 +1,18 @@
+# Workshop co-chairs. Used on the Committees and Contact pages and in the footer.
+# TODO: replace the placeholders with the COINE 2027 co-chairs.
+
+- name: "Nadin Kokciyan"
+  affiliation: "University of Edinburgh, UK"
+  email: "nadin.kokciyan@ed.ac.uk"
+  url: "https://homepages.inf.ed.ac.uk/nkokciya/"
+
+- name: "Jessica Woodgate"
+  affiliation: "University of Bristol, UK"
+  email: "jessica.woodgate@bristol.ac.uk"
+  url: "https://jessica-woodgate.github.io/"
+  
+- name: "Nirav Ajmeri"
+  affiliation: "University of Bristol, UK"
+  email: "nirav.ajmeri@bristol.ac.uk"
+  url: "https://niravajmeri.github.io"
+  

@@ -1,0 +1,49 @@
+// Design tokens.
+// Palette drawn from Hanoi: the deep green of Hoàn Kiếm lake, jade, and lotus.
+// Lotus is reserved for one job: marking the next upcoming deadline.
+
+:root {
+  --paper: #ffffff;
+  --mist: #edf2ef;
+  --line: #d3ddd8;
+  --ink: #183029;
+  --slate: #4e625b;
+  --jade: #1d6b53;
+  --jade-deep: #134a39;
+  --on-jade: #ffffff;
+  --lotus: #c2456e;
+
+  --font-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Literata", Georgia, "Times New Roman", serif;
+
+  // Type scale (px at 16px root): 14, 16, 18, 21, 24, 36, 48, 72
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.125rem;
+  --step-2: 1.3125rem;
+  --step-3: 1.5rem;
+  --step-4: 2.25rem;
+  --step-5: 3rem;
+
+  --measure: 40rem;
+  --wrap: 74rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --radius: 6px;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1d19;
+    --mist: #162923;
+    --line: #29433a;
+    --ink: #e4eee9;
+    --slate: #a3b6af;
+    --jade: #74cfac;
+    --jade-deep: #a6e3cb;
+    --on-jade: #0f1d19;
+    --lotus: #f290b0;
+    color-scheme: dark;
+  }
+}

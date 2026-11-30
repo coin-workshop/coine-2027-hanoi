@@ -1,0 +1,25 @@
+{%- comment -%}
+  Important dates from _data/dates.yml.
+  Usage: {% include dates.html variant="timeline" %}  (homepage)
+         {% include dates.html variant="list" %}      (sidebar)
+  site.js marks past dates and highlights the next one.
+{%- endcomment -%}
+{%- assign variant = include.variant | default: "timeline" -%}
+<ol class="dates dates--{{ variant }}">
+  {%- for d in site.data.dates %}
+  {%- assign iso = d.date | date: "%Y-%m-%d" %}
+  {%- assign shown = d.date | date: "%-d %B %Y" %}
+  {%- if d.display %}{% assign shown = d.display %}{% endif %}
+  <li class="dates__item" data-date="{{ iso }}">
+    <span class="dates__label">{{ d.label }}</span>
+    <span class="dates__when">
+      {%- for w in d.was %}<s class="dates__was">{{ w | date: "%-d %B %Y" }}</s> {% endfor -%}
+      <time datetime="{{ iso }}">{{ shown }}</time>
+    </span>
+    {%- if d.note %}
+    <span class="dates__note">{{ d.note }}</span>
+    {%- endif %}
+    <span class="dates__status" hidden></span>
+  </li>
+  {%- endfor %}
+</ol>

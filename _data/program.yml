@@ -1,0 +1,74 @@
+# Workshop program, rendered on the Program page.
+#
+# Set `published: true` once the schedule is final. Until then the page
+# says when the program will be announced.
+#
+# Each entry in `schedule` is one of these kinds:
+#
+#   session   a block of talks; list them under `talks`
+#   break     coffee, lunch, etc.
+#   keynote   links to the Keynote page; shows the first speaker in _data/keynotes.yml
+#   plenary   anything else: opening, panel, closing
+#
+# A talk can point to an accepted paper by id (title, authors, type and PDF
+# come from _data/papers.yml), or give its own title and authors.
+
+published: false
+
+day: "3 May 2027"              # as it should read on the page
+room: "To be announced"
+room_url: ""
+
+formats:
+  - "Full papers: 15 minutes (12 minutes talk, 3 minutes questions)"
+  - "Short and blue sky papers: 10 minutes (8 minutes talk, 2 minutes questions)"
+
+schedule:
+  - kind: plenary
+    time: "08:50–09:05"
+    title: "Welcome and opening"
+
+  - kind: session
+    time: "09:05–10:15"
+    title: "Session 1"
+    talks:
+      # - time: "09:05"
+      #   paper: 1
+      # - time: "09:20"
+      #   title: "A talk that is not in papers.yml"
+      #   authors: "Speaker Name"
+
+  - kind: break
+    time: "10:15–11:00"
+    title: "Coffee break"
+
+  - kind: session
+    time: "11:00–12:30"
+    title: "Session 2"
+    talks:
+
+  - kind: break
+    time: "12:30–14:00"
+    title: "Lunch break"
+
+  - kind: keynote
+    time: "14:00–14:45"
+    title: "Keynote"
+
+  - kind: session
+    time: "14:45–15:30"
+    title: "Session 3"
+    talks:
+
+  - kind: break
+    time: "15:30–16:15"
+    title: "Coffee break"
+
+  - kind: session
+    time: "16:15–17:05"
+    title: "Session 4"
+    talks:
+
+  - kind: plenary
+    time: "17:05–17:45"
+    title: "Reflections and closing"

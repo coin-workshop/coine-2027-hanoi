@@ -1,0 +1,32 @@
+# Important dates, in chronological order.
+# They appear on the homepage (as a timeline) and beside the call for papers.
+#
+#   label:   what happens
+#   date:    YYYY-MM-DD; used for formatting and for the "next deadline" marker
+#   display: optional text that replaces the formatted date (e.g. "3–4 May 2027")
+#   note:    optional short note shown under the date
+#   was:     optional list of earlier dates, shown struck through, for extensions
+#
+# Example of an extension:
+#   - label: Paper submission
+#     date: 2027-02-07
+#     was: [2027-01-24]
+#     note: Extended
+
+- label: Paper submission
+  date: 2027-01-24
+
+- label: Author notification
+  date: 2027-02-28
+
+- label: AAMAS early registration
+  date: 2027-03-17
+  note: Tentative, set by AAMAS
+
+- label: Camera-ready
+  date: 2027-03-28
+
+- label: Workshop
+  date: 2027-05-03
+  display: "3–4 May 2027"
+  note: Exact day to be confirmed
