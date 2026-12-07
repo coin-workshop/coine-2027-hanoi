@@ -13,18 +13,21 @@
 #     was: [2027-01-24]
 #     note: Extended
 
+- label: Abstract submission
+  date: 2027-01-21
+
 - label: Paper submission
-  date: 2027-01-24
+  date: 2027-01-28
 
 - label: Author notification
-  date: 2027-02-28
+  date: 2027-03-01
 
 - label: AAMAS early registration
   date: 2027-03-17
   note: Tentative, set by AAMAS
 
 - label: Camera-ready
-  date: 2027-03-28
+  date: 2027-01-04
 
 - label: Workshop
   date: 2027-05-03
