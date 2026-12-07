@@ -38,11 +38,11 @@ All papers must be prepared in the [Springer LNCS format](https://www.springer.c
 
 - Early-innovation and work-in-progress papers. These will be reviewed with an emphasis on the novelty and originality of the idea.
 
-**PhD Student track (new for COINE 2027)**: Extended abstracts, 4 pages, including references. 
+**PhD Spotlight track (new for COINE 2027)**: Extended abstracts, 4 pages, including references. 
 
 - This track provides an opportunity for doctoral students to present their research to the full workshop audience and receive feedback. The student track aims to highlight promising doctoral research and foster engagement between early-career researchers and the wider COINE community. The PhD student must be the sole author and the presenter at the workshop.
 
-All papers must be written in English and submitted in PDF format. **Please indicate the track at the end of the paper title: (Main), (Poster) or (PhD Student).**
+All papers must be written in English and submitted in PDF format. **Please indicate the track at the end of the paper title: (Main), (Early Innovation) or (PhD Spotlight).**
 
 ## Submission and Review
 
@@ -55,18 +55,6 @@ The OpenReview submission link will be announced here.
 **Review process**: Submissions will be reviewed single-blind by at least two independent Programme Committee members. Papers will be evaluated on originality, quality, clarity and relevance to the workshop.
 
 **Presentation and Attendance**: At least one author of each accepted paper is expected to register for the workshop and present the work in person. You should contact the organisers in exceptional circumstances.
-
-## At the Workshop
-
-Paper sessions will include contributions from both the Main track and the PhD Student track. Main track presentations will be allocated around 15 minutes, including time for questions and discussion, while PhD Student track presentations will follow a shorter format of approximately 8 minutes, including Q&A. The exact presentation timings will be determined based on the number of accepted papers and the time available. The workshop aims to provide ample opportunities for constructive feedback, in-depth discussions, and interaction among participants.
-
-Accepted Early Innovation track papers will be presented as posters during coffee breaks.
-
-We will encourage each speaker to submit a video recording of their talk before the workshop. We plan to make the recordings accessible on the workshop website.
-
-## Student Accessibility and Engagement Plan
-
-The COINE workshop has been restructured to be more welcoming to early career researchers, particularly PhD students. The programme opens with a tutorial-style keynote introducing core COINE terminology, and the panel will include speakers that represent a diverse range of perspectives from different career stages. PhD students are encouraged to submit full papers to the Main Track, where a Best Student Paper award will recognise and raise the visibility of emerging researchers. A new PhD Spotlight Track will accept extended abstracts on ongoing doctoral research, with each accepted student presenting their work and being paired with a topic-matched mentor from the COINE community for discussion during a coffee break. All workshop sessions will be chaired by a mix of academics, postdocs and PhD students.
 
 ## Best Paper and Best Student Paper
 
