@@ -6,40 +6,45 @@ aside: dates
 
 ## Overview
 
-Multi-agent systems (MAS) are often understood as complex entities in which a multitude of agents interact, usually with some intended individual or collective purpose. Such a view tends to assume some form of structure, or set of norms or conventions that articulate or restrain interactions in order to support agents to be more effective in attaining their goals, more certain for participants or more predictable. The engineering of effective regulatory mechanisms is a key problem for the design of open complex MAS.
+Multi-agent systems (MAS) are often understood as complex entities in which many agents interact, usually with some intended individual or collective purpose. Such a view tends to assume some form of structure, or a set of norms or conventions, that articulates or constrains interactions so that agents can attain their goals more effectively and their behaviour becomes more certain and predictable for participants. Engineering effective regulatory mechanisms is therefore a key problem in the design of open, complex MAS.
 
-Due to the growing pervasiveness of Agentic AI in open socio-technical environments, the relevance of this problem has become particularly evident in recent years. Openness, heterogeneity, dynamicity, and scalability of such MAS pose new demands, raising a range of challenges and opportunities. The view of coordination and control has to be expanded to consider not only an agent-centric perspective but societal and organization-centric views as well. Moreover, in the case of open MAS, the autonomy of individual agents can work against the effectiveness of the society. A need thus arises for tools and techniques that articulate interactions in order to make MAS more effective in attaining collective goals; aligning agent behaviors with shared human values; and more trustworthy, predictable and understandable for humans.
+The growing pervasiveness of agentic AI in open socio-technical environments has made this problem particularly evident in recent years. Increasing openness, heterogeneity, dynamicity and scalability place further demands on MAS, raising a range of challenges and opportunities. Coordination and control must now be viewed not only from an agent-centric perspective but also from societal and organisation-centric perspectives. In open MAS, the autonomy of individual agents can also work against the effectiveness of the society as a whole. There is thus a need for tools and techniques that articulate interactions so that MAS are more effective in attaining collective goals, better aligned with shared human values, and more trustworthy, predictable, accountable, and understandable for humans.
 
-Coordination, organizations, institutions, norms and ethics (COINE) are five key governance elements for the regulation of open MAS. The COINE workshop aims to unite researchers in autonomous agents and MAS who focus on the scientific and technological aspects of social coordination, organizational theory, normative MAS, artificial or electronic institutions, and agents aware of norms, policies, and ethics.
+Coordination, organizations, institutions, norms and ethics (COINE) are five key governance elements for the regulation of open MAS. The COINE workshop brings together researchers in autonomous agents and MAS who work on the scientific and technological aspects of social coordination, organizational theory, normative MAS, artificial and electronic institutions, and agents that are aware of norms, policies, and ethics. 
+
+The workshop complements the main AAMAS programme by providing space for relaxed, in-depth discussion of MAS from a sociotechnical perspective. Previous editions of COINE have fostered collaboration across these research areas. This year's programme has been specifically designed to welcome and engage PhD researchers.
 
 ## Topics
 
-We seek to attract papers that address:
+We invite submissions on topics including, but not limited to:
 
-- Mathematical, logical, computational, philosophical, legal, and pragmatic issues related to the issues above
-- Modeling, animation and simulation techniques for open MAS
-- Tools, prototypes and actual working systems
-- Topics investigating the relationship between COINE and the rapidly evolving AI landscape (e.g., including LLMs and Generative AI)
-- Topics exploring the value-aligned problems within MAS in the COINE domain
-- Experimental investigation of the effectiveness of COINE technologies
-- Challenging or innovative ideas relevant to the field
+- Mathematical, logical, computational, philosophical, legal, and pragmatic aspects of COINE;
+- Modeling, animation and simulation techniques for open MAS;
+- Tools, prototypes and actual working systems;
+- The relationship between COINE and the rapidly evolving AI landscape, including large language models (LLMs) and generative AI;
+- Value alignment problems in MAS within the COINE domain;
+- Experimental evaluation of the effectiveness of COINE technologies;
+- Challenging or innovative ideas relevant to the field.
 
 ## Tracks
 
-Participants are invited to submit a paper in the [LNCS format]({{ site.lncs_guidelines_url }}) to the following tracks:
+All papers must be prepared in the [Springer LNCS format](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines). We invite three types of submission:
 
-Main track
-: Full research papers, 16 pages, excluding references.
+**Main track**: Full research papers, 16 pages, excluding references.
 
-Poster track
-: Early-innovation papers that are work-in-progress papers, 10 pages, excluding references. These will be reviewed with an emphasis on novelty/originality of the idea.
+- Full research papers presenting substantial original contributions. Papers that are submitted to this track will be considered for a Best Paper award, and a Best Student Paper award if the first author is a student. The selection of these papers will be done by the Program Committee members and the workshop organizers.
+  
+**Early Innovation track**: Early-innovation papers that are work-in-progress, 10 pages, excluding references. 
 
-PhD Student track (new for COINE 2027)
-: Extended abstracts, 4 pages, including references. PhD students are invited to describe their PhD topic and outline some of the results obtained so far as well as their plans for continuing the work.
+- Early-innovation and work-in-progress papers. These will be reviewed with an emphasis on the novelty and originality of the idea.
+
+**PhD Student track (new for COINE 2027)**: Extended abstracts, 4 pages, including references. 
+
+- This track provides an opportunity for doctoral students to present their research to the full workshop audience and receive feedback. The student track aims to highlight promising doctoral research and foster engagement between early-career researchers and the wider COINE community. The PhD student must be the sole author and the presenter at the workshop.
 
 All papers must be written in English and submitted in PDF format. **Please indicate the track at the end of the paper title: (Main), (Poster) or (PhD Student).**
 
-## Submission and review
+## Submission and Review
 
 {% if site.submission_url and site.submission_url != "" -%}
 All submissions will be managed through OpenReview: [{{ site.submission_url }}]({{ site.submission_url }})
@@ -47,19 +52,21 @@ All submissions will be managed through OpenReview: [{{ site.submission_url }}](
 The OpenReview submission link will be announced here.
 {%- endif %}
 
-Submissions will be reviewed by the organising committee and program committee, with each submission receiving at least two independent reviews.
+**Review process**: Submissions will be reviewed single-blind by at least two independent Programme Committee members. Papers will be evaluated on originality, quality, clarity and relevance to the workshop.
 
-Submission of a paper should be regarded as an undertaking that, should the paper be accepted, at least one of the authors will attend the workshop to present the work. 
+**Presentation and Attendance**: At least one author of each accepted paper is expected to register for the workshop and present the work in person. You should contact the organisers in exceptional circumstances.
 
-## At the workshop
+## At the Workshop
 
 Paper sessions will include contributions from both the Main track and the PhD Student track. Main track presentations will be allocated around 15 minutes, including time for questions and discussion, while PhD Student track presentations will follow a shorter format of approximately 8 minutes, including Q&A. The exact presentation timings will be determined based on the number of accepted papers and the time available. The workshop aims to provide ample opportunities for constructive feedback, in-depth discussions, and interaction among participants.
 
-Accepted Poster track papers will be presented as posters during coffee breaks.
-
-Every accepted student speaker will be assigned to a mentor from the COINE community, and will be able to discuss their research with their mentor during one of the coffee breaks. The workshop organizers will match PhD students with mentors based on research topics.
+Accepted Early Innovation track papers will be presented as posters during coffee breaks.
 
 We will encourage each speaker to submit a video recording of their talk before the workshop. We plan to make the recordings accessible on the workshop website.
+
+## Student Accessibility and Engagement Plan
+
+The COINE workshop has been restructured to be more welcoming to early career researchers, particularly PhD students. The programme opens with a tutorial-style keynote introducing core COINE terminology, and the panel will include speakers that represent a diverse range of perspectives from different career stages. PhD students are encouraged to submit full papers to the Main Track, where a Best Student Paper award will recognise and raise the visibility of emerging researchers. A new PhD Spotlight Track will accept extended abstracts on ongoing doctoral research, with each accepted student presenting their work and being paired with a topic-matched mentor from the COINE community for discussion during a coffee break. All workshop sessions will be chaired by a mix of academics, postdocs and PhD students.
 
 ## Best Paper and Best Student Paper
 
@@ -67,6 +74,6 @@ Papers submitted to the Main track will be considered for a Best Paper award, an
 
 ## Publication
 
-COINE has a tradition of publishing an annual volume of revised and extended papers in the Springer Lecture Notes in Artificial Intelligence series, and we aim to continue this tradition for COINE 2027. Authors of selected accepted papers will be invited to submit revised versions for inclusion in the post-proceedings. In their revisions, authors need to take into account the initial reviews and the workshop discussions. The revised papers will be reviewed by a member of the review committee and the workshop organisers.
+As with previous COINE workshops, COINE 2027 will publish post-proceedings in Springer’s LNCS series. Authors of papers submitted to all tracks will be invited to submit revised and extended versions of their paper for consideration in these post-proceedings. Revised papers must take into account the feedback received during the workshop. Only papers presented at the workshop will be considered. 
 
-In addition to the post-proceedings, we are exploring the possibility of organising a journal special issue featuring selected contributions from the workshop.
+In addition, the organisers are exploring the possibility of a journal special issue featuring extended versions of selected workshop papers. 
